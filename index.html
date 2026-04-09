@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body{
+    background:#f7f7f7;
+    color:#333;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:700;
+    font-size:18px;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#555;
+    font-size:14px;
+}
+
+.hero{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:#666;
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.button{
+    display:inline-block;
+    padding:12px 28px;
+    background:#111;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.button:hover{
+    background:#333;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    font-size:13px;
+    color:#888;
+}
+
+@media (max-width:768px){
+    .hero h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Brand</div>
+    <nav>
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Welcome</h1>
+        <p>簡單、現代、專注於你真正想做的事情</p>
+        <a href="#" class="button">開始探索</a>
+    </div>
+</section>
+
+<footer>
+© 2026 Your Brand
+</footer>
+
+</body>
+</html>
